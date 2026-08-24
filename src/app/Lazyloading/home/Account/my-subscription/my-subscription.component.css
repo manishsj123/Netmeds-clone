@@ -1,0 +1,165 @@
+.sub{
+    margin: 10px;
+}
+
+.sub-st{
+    display: flex;
+    justify-content: space-between;
+}
+
+.icon{
+    margin-top: -6px;
+    margin-left: -645px;
+}
+
+.sub-st p {
+    font-family: 'Lato', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(21,27,57,.6);
+    line-height: 16px;
+    letter-spacing: 1px;
+    padding: 0;
+    margin: 0;
+    text-transform: uppercase;
+    clear: both;
+}
+
+.sub-st button{
+    font-size: 14px;
+    line-height: 16px;
+    color: #fff;
+    width: 34%;
+    display: inline-block;
+    text-align: center;
+    text-transform: uppercase;
+    padding: 14px 0;
+    border-radius: 4px;
+}
+
+.sub-p p{
+    font-family: 'Lato', sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(21,27,57,.6);
+    line-height: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.sub-button{
+    width: 100%;
+    text-align: center;
+}
+
+.sub-button svg{
+    height: 18px;
+}
+
+.sub-button button{
+    background-color: #ef4281;
+    color: white;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    width: 28%;
+}
+
+.pointer-st{
+    list-style: none;
+    padding: 10px 0;
+}
+
+.pointer-st li{
+    margin: 0 0 16px;
+    display: inline-block;
+    width: 100%;
+}
+
+.pointer-1st-img img{
+    float: left;
+    width: 58px;
+}
+
+.card-del{
+    float: left;
+    width: 75%;
+    padding: 6px 0 0 14px;
+    text-align: left;
+}
+
+.btn-last{
+    display: flex;
+    justify-content: center;
+}
+
+.last-btn{
+    background-color: #24aeb1;
+    color: #fff;
+    border-radius: 4px;
+    box-shadow: none!important;
+    -webkit-box-shadow: none!important;
+    -moz-box-shadow: none!important;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 12px 0;
+    width: 80%;
+    height: 100%;
+    margin: 5px;
+    border: 0;
+    cursor: pointer;
+    outline: 0;
+    font-family: 'Lato', sans-serif;
+    font-weight: 600;
+    text-align: center;
+}
+
+
+
+.sec-2-rad {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    transition: 2s;
+    transition: 1s ease-in-out
+}
+
+
+
+.sec-2-bars{
+    justify-content: space-between;
+    width: 100%;
+    display: flex;
+}
+
+.dot{
+    margin-left: 30px;
+    margin-top: 5px;
+    border-radius: 92px;
+    width: 6px;
+    height: 6px;
+    background-color: #d0d1d7;
+
+}
+
+.bars-1{
+    text-align: center;
+    cursor: pointer;
+}
+
+.give-click{
+    width: 20%;
+    height: 20%;
+}
+
+.red-1{
+    transition: 2s;
+    
+}
+
+.modal-new {
+    margin: 20px;
+}
+
+.modal-new p{
+    font-size: 20px;
+}

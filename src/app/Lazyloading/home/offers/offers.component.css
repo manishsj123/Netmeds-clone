@@ -1,0 +1,228 @@
+
+
+.main-offer{
+    background-color: #f3f3f3;
+    padding-left: 220px;
+}
+
+.main-offer .item{
+    box-sizing: border-box!important;
+    clear: both;
+    font-family: Lato!important;
+    margin: 0 auto!important;
+    min-width: 1030px;
+    max-width: 1680px;
+    padding: 12px 16px!important;
+    width: 100%;
+    font-size: 12px;
+   
+}
+
+.item a{
+    text-decoration: none;
+    color: #24aeb1;
+}
+
+.selet-item{
+    font-weight: 800;
+}
+
+.offer-title{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    margin: 0 16px 16px;
+}
+
+.offer-title h1{
+    font-size: 19px;
+    letter-spacing: .25px;
+    display: block;
+    padding: 4px 0;
+    font-weight: 700;
+}
+
+.offer-list{
+    display: block;
+}
+
+.left-offerblock{
+    float: left;
+    width: 232px;
+    height: 80px;
+    background: #fff;
+    border-radius: 8px;
+    margin-right: 24px;
+    padding: 16px 24px;
+}
+
+.left-offerblock h2{
+    margin: 0 0 16px;
+    font-size: 12px;
+    font-family: LatoBold;
+    color: rgba(21,27,57,.6);
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    padding: 0;
+    font-weight: 700;
+}
+
+.clearfiex{
+    display: block;
+}
+
+.clearfiex ul li{
+    padding: 0;
+    margin: 0 0 16px;
+    line-height: normal;
+    color: #151b39;
+    font-size: 14px;
+}
+
+.clearfiex ul {
+    list-style: none;
+}
+
+.clearfiex li{
+    display: list-item;
+}
+
+.clearfiex ul li label{
+    width: 100%;
+    margin: 0;
+    height: 18px;
+    color: rgba(21,27,57,.6);
+    line-height: 19px;
+    margin-left: -31px;
+}
+
+.clearfiex input{
+    margin-right: 8px;
+    margin: 0;
+    font-family: inherit;
+    font-size: inherit;
+    line-height: inherit;
+}
+
+.roool-block{
+    float: left;
+    width: calc(440px - 120px);
+    /* display: flex;
+    flex-wrap: wrap; */
+    justify-content: center;
+}
+
+.offer-page{
+    margin-right: 24px;
+    margin-bottom: 24px;
+    width: 445px;
+    height: 410px;
+}
+
+.card-text{
+    font-size: 10px;
+}
+
+.offer-valid{
+    float: left;
+    color: #378f30;
+    font-family: LatoBold;
+    letter-spacing: 0.1px;
+    text-transform: uppercase;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.span-code{
+    font-size: 9px;
+    position: relative;
+    top: -13px;
+    color: #737688;
+}
+
+.box{
+    height: 305vh;
+    background-color: #f3f3f3;
+}
+
+.copy-code{
+    float: right;
+    width: 98px;
+    height: 48px;
+    margin-right: 16px;
+    text-align: center;
+    margin-top: -37px;
+    
+}
+
+.copy-code button{
+    background-color: rgba(36,174,177,.08);
+    color: #24aeb1;
+    padding: 0;
+    font-family: LatoBold;
+    text-transform: uppercase;
+    font-size: 12px;
+    height: 32px;
+    border: 0;
+    width: 98px;
+    border-radius: 3px;
+    margin: 8px 0;
+    margin-left: 22px;
+    font-weight: 800;
+}
+
+.card-title{
+    font-size: 14px;
+}
+
+.view-offer{
+    float: right;
+    margin-top: -9px;
+}
+
+.view-offer a{
+    text-decoration: none;
+    outline: 0;
+    cursor: pointer;
+    color: rgba(21,27,57,.6);
+    font-size: 10px;
+}
+
+.root-card{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+    width: 50vw;
+}
+
+.offer-button{
+    
+}
+
+.offer-button button{
+    width: 100%;
+    background-color: #219fa2;
+    color: white;
+    font-family: 'Lato', sans-serif;
+}
+
+.offer-button button::after{
+    content: "Add offer";
+}
+
+.flot-down{
+    position: absolute;
+    bottom: 0;
+    width: 90%;
+    padding: 10px;
+}
+
+.clsname{
+    background-color: red !important;
+
+}
+
+.clsname::before {
+    content: "remove offer "!important;
+    
+}
+
+

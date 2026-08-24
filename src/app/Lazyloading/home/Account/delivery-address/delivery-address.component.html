@@ -1,0 +1,226 @@
+<p-toast></p-toast>
+<p-confirmDialog [style]="{width: '30vw'}"></p-confirmDialog>
+
+<div style="background-color: white; width: 90%; left: 50px;" class=" m-3">
+    <div class="">
+        <h2 class="add-txt">DELIVERY ADDRESS</h2>
+
+        <div class="button">
+            <button class="form-control" data-bs-toggle="modal" data-bs-target="#exampleModal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-lg"
+                    viewBox="0 0 16 16">
+                    <path fill-rule="evenodd"
+                        d="M8 2a.5.5 0 0 1 .5.5v5h5a.5.5 0 0 1 0 1h-5v5a.5.5 0 0 1-1 0v-5h-5a.5.5 0 0 1 0-1h5v-5A.5.5 0 0 1 8 2" />
+                </svg>
+                Add New Address
+            </button>
+        </div>
+
+        <div class="toprocess"> 
+            <p *ngIf="seladd"> Select dilivery address </p>
+            <button (click)="onpro()" *ngIf="selbtn" >Process <svg style=" height: 16px; margin: 7px; " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.--><path fill="#ffffff" d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></button>
+        </div>
+
+
+        <div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="exampleModalLabel">Add Address</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div style="background-color: #f6f6f7;">
+                        <div class="card m-2" style="width: 30rem;margin-left: 9px;">
+                            <div class="card-body">
+                                <form [formGroup]="formdata" (ngSubmit)="getdata()">
+
+                                    <input type="hidden" formControlName="id">
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="pincode"
+                                                    formControlName="pincode" id='pincode' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.pincode.invalid}" />
+                                                <label for="pincode" class="form__label">Pin code</label>
+
+                                                <div *ngIf="vaalidflag && r.pincode.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the pincode
+                                                </div>
+                                            </div>
+                                        </span>
+                                    </div>
+
+                                    <div class="modal-body d-flex">
+                                        <span class="p-float-label">
+                                            <input pInputText id="city" formControlName="city" class="m-2" required
+                                                [ngClass]="{'is-invalid': vaalidflag && r.city.invalid}" />
+                                            <label style="top: 21px" for="city">City</label>
+
+                                            <div *ngIf="vaalidflag && r.city.errors?.['required']"
+                                                class="invalid-feedback">
+                                                Please enter the city
+                                            </div>
+                                        </span>
+                                        <span class="p-float-label">
+                                            <input pInputText id="state" formControlName="state" class="m-2" required
+                                                [ngClass]="{'is-invalid': vaalidflag && r.state.invalid}" />
+                                            <label  style="top: 21px" for="state">State</label>
+
+                                            <div *ngIf="vaalidflag && r.state.errors?.['required']"
+                                                class="invalid-feedback">
+                                                Please enter the state
+                                            </div>
+                                        </span>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="fname"
+                                                    formControlName="fname" id='fname' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.fname.invalid}" />
+                                                <label for="fname" class="form__label">First Name</label>
+
+                                                <div *ngIf="vaalidflag && r.fname.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the First Name
+                                                </div>
+                                            </div>
+                                        </span>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="lname"
+                                                    formControlName="lname" id='lname' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.lname.invalid}" />
+                                                <label for="lname" class="form__label">Last name</label>
+
+                                                <div *ngIf="vaalidflag && r.lname.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the last name
+                                                </div>
+                                            </div>
+                                        </span>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="addre"
+                                                    formControlName="addre" id='addre' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.addre.invalid}" />
+                                                <label for="addre" class="form__label">Adress</label>
+
+                                                <div *ngIf="vaalidflag && r.addre.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the address
+                                                </div>
+                                            </div>
+                                        </span>
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="lkmark"
+                                                    formControlName="lmark" id='lkmark' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.lmark.invalid}" />
+                                                <label for="lkmark" class="form__label">Land mark</label>
+
+                                                <div *ngIf="vaalidflag && r.lmark.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the land marks
+                                                </div>
+                                            </div>
+                                        </span>
+
+                                    </div>
+
+                                    <div class="modal-body">
+                                        <span class="">
+                                            <div class="form__group field">
+                                                <input type="input" class="form__field" placeholder="pnum"
+                                                    formControlName="pnum" id='plablel' required
+                                                    [ngClass]="{'is-invalid': vaalidflag && r.pnum.invalid}" />
+                                                <label for="plablel" class="form__label">Phone number</label>
+
+                                                <div *ngIf="vaalidflag && r.pnum.errors?.['required']"
+                                                    class="invalid-feedback">
+                                                    Please enter the phone number
+                                                </div>
+                                            </div>
+                                        </span>
+
+                                    </div>
+
+                                    <button type="submit" data-bs-dismiss="modal" class="form-control button-cls"
+                                        style="background-color: #24aeb1;">Save Address</button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="">
+            <div class="add-div m-2" *ngFor="let dt of alldata">
+                <div class="add-card" [ngClass]="{'givecardcolor':givcol1}" [class.click]="sample6==dt">
+                    <div class="add-check">
+                        <input type="checkbox" class="add-chekbox" (click)="addwish(dt)">
+                    </div>
+                    <div class="add-table m-2">
+                        <table>
+
+                            <tr>
+                                <div class="add-names">
+                                    <b>{{dt.fname | titlecase}} {{dt.lname | titlecase}}</b>
+                                </div>
+                            </tr>
+                            <tr>
+                                <div class="add-address">
+                                    {{dt.addre}} ,{{dt.lmark}}
+                                </div>
+                            </tr>
+                            <tr>
+                                <div class="add-state">
+                                    {{dt.city}}-{{dt.pincode}} ,{{dt.state}}
+                                </div>
+                            </tr>
+                            <tr>
+                                <div class="add-phonenum">
+                                    {{dt.pnum}}
+                                </div>
+                            </tr>
+
+                            <tr>
+                               
+
+                                <button class="m-4 add-button" (click)="Ondelete(dt)">Delete</button>
+                                <button class="m-4 add-button" (click)="OnUp(dt)" 
+                                data-bs-toggle="modal" data-bs-target="#exampleModal">Modify</button>
+
+                                    
+                                    <!-- <p-button (click)="confirm1()" icon="pi pi-check" label="Confirm"></p-button> -->
+                                    <!-- <p-button (click)="confirm2(dt)" icon="pi pi-times" label="Delete"
+                                        class="p-button-danger"></p-button> -->
+                                
+
+                            </tr>
+
+                            <tr>
+
+                            </tr>
+
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>

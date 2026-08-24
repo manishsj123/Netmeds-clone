@@ -1,0 +1,95 @@
+main{
+    margin-left: 10px;
+    margin-right: 10px;
+}
+
+.inp-radio{
+    margin-top: -23px;
+}
+
+.inp-selec{
+    border-radius: 0px;
+    border: 1px solid;
+}
+
+.inp-area{
+    border-radius: 0px;
+    border: 1px solid;
+    height: 150px;
+}
+
+.massage a{
+    text-decoration: none;
+}
+
+.check-box input{
+    width: 17px;
+    height: 20px;
+    margin-top: -5px;
+    border-radius: 0px;
+    cursor: pointer;
+}
+
+.check-box span{
+    position: relative;
+    top: -5px;
+    left: 6px;
+}
+
+.ref-button{
+    /* display: contents; */
+}
+
+.ref-button svg{
+    height: 21px;
+    margin-left: 18px;
+    top: -28px;
+    position: relative;
+    left: 165px;
+    cursor: pointer;
+   
+}
+
+.ref-button svg:hover{
+    transform: rotate(300deg);
+}
+
+.human-inp input{
+    width: 32px;
+    text-align: center;
+}
+
+.human-inp-2 input{
+    width: 155px;
+    color: #2ecc71;
+    text-align: center;
+}
+
+.required-field{
+
+}
+
+.required-field svg{
+    height: 23px;
+}
+
+.required-field p{
+    color: red;
+}
+
+.required-field-true svg{
+    height: 23px;
+}
+
+.check-button button{
+    font-size: 18px;
+    background-color: #d3efef;
+    color: white;
+    text-transform: uppercase;
+    font-weight: 600;
+    font-family: 'Lato', sans-serif;
+}
+
+.givbtncol{
+    background-color: #24aeb1 !important;
+}

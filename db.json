@@ -1,0 +1,115 @@
+{
+  "ayush": [
+    {
+      "id": 1,
+      "discount": "w",
+      "imagepath": "w",
+      "rating": "w",
+      "productname": "w",
+      "manifactorer": "w",
+      "price": "w",
+      "MRP": "what ",
+      "category": "w",
+      "brands": "w"
+    }
+  ],
+  "covid": [],
+  "devices": [],
+  "diabeties": [],
+  "eyewear": [],
+  "fitness": [],
+  "healthconditions": [],
+  "momandbaby": [],
+  "personalcare": [],
+  "sexsualwellness": [],
+  "surgical": [],
+  "veterinary": [],
+  "stores": [],
+  "trending": [],
+  "fragrances": [],
+  "mensgrooming": [],
+  "hair": [],
+  "makeup": [],
+  "skincare": [],
+  "toolsandapplience": [],
+  "offers": [
+    {
+      "id": 1,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1707138309_Mobile_Landing_Banner.jpg",
+      "proname": "NMSNEW",
+      "cuppon": "Coupon Code",
+      "des": "From 1st to 29th February 2024, get Flat 25% OFF* (max discount: Rs 700) on Your First Pre-Paid/COD Medicine order, AND upon delivery, a 25% NMS SuperCash* (max cashback: Rs. 1000) on ‘pre-paid’ medicine order. *Minimum order of medicines (along with ANY other products) required: Rs 1249. *T&C "
+    },
+    {
+      "id": 2,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1707138214_Mobile_Landing_Banner.jpg",
+      "proname": "NMS18",
+      "cuppon": "Coupon Code",
+      "des": "From 1st to 29th February 2024, get Flat 18% OFF* (max. discount: Rs. 2000) on PrePaid/COD medicine orders & 20% NMS SuperCash* (max. cashback: Rs. 1000) on ‘PrePaid’ medicine orders. *Minimum order (along with ANY other products) required: Rs 1499. *T&C "
+    },
+    {
+      "id": 3,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1704047266_Mobile_Landing_Banner.jpg",
+      "proname": "NMS15",
+      "cuppon": "Coupon Code",
+      "des": "From 1st to 29th February 2024, get Flat 15% OFF* (max. discount: Rs. 2000) on PrePaid/COD medicine orders & 30% NMS SuperCash* (max. cashback: Rs. 1000) on ‘PrePaid’ medicine orders. *Minimum order (along with ANY other products) required: Rs 799. *T&C "
+    },
+    {
+      "id": 4,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1698761637_Mobile_Landing_Banner.jpg",
+      "proname": "NMS10",
+      "cuppon": "Coupon Code",
+      "des": "From 1st to 29th February 2024, get Flat 10% OFF* (max. discount: Rs. 2000) on PrePaid/COD medicine orders & 20% NMS SuperCash* (max. cashback: Rs. 1000) on ‘PrePaid’ medicine orders. *Minimum order (along with ANY other products) required: Rs 499. *T&C"
+    },
+    {
+      "id": 5,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1698767279_Mobile_Landing_Banner.jpg",
+      "proname": "NMSNEW20",
+      "cuppon": "Coupon Code",
+      "des": "From 1st to 29th February 2024, get Flat 20% OFF* (max discount: Rs 2000) on Your First Pre-Paid/COD Medicine order, AND upon delivery, a 20% NMS SuperCash* (max cashback: Rs. 1000) on ‘pre-paid’ medicine order. *Minimum order of medicines (along with ANY other products) required: Rs 799. *T&C"
+    },
+    {
+      "id": 6,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1689747516_Mobile_Landing.jpg",
+      "proname": "",
+      "des": "Get FREE shipping* on Your First Pre-Paid/COD orders. *Minimum order of Rs. 250 is required to get FREE Shipping. *T&C apply"
+    },
+    {
+      "id": 7,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1706709607_Mobile_Landing_Banner.jpg",
+      "proname": "",
+      "des": "Get Simpl Cashback of up to Rs. 500 with assured Cashback of Rs. 40 on your FIRST-EVER payment via Simpl for ANY purchases* worth a minimum of Rs. 799 or more on Netmeds. This offer is valid from 1st to 29th February 2024. *T&C"
+    },
+    {
+      "id": 8,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1704046886_Mobile_Home.jpg",
+      "proname": "",
+      "des": "Get Freecharge UPI Cashback of up to Rs. 35 on a minimum purchase of ANY products* worth Rs. 999, when you pay via Freecharge UPI option on Netmeds website/app. Offer is valid ONCE per user during the offer period. *Offer valid from 1st January to 28th February, 2024. *T&C apply."
+    },
+    {
+      "id": 9,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1706725946_Mobile_Landing_Banner.jpg",
+      "proname": "",
+      "des": "ALL users get assured Cashback of max. Rs. 500 on ONLY one transaction of min. Rs 999 Up to 8X Rewards on ANY no. of transactions of ANY value using “Pay with Rewards” payment option @ Netmeds.com, & applying coupon code inside Pay with Rewards. Offer from 1st – 29th February 2024 *T&C"
+    },
+    {
+      "id": 10,
+      "imgppath": "https://www.netmeds.com/images/cms/offers/1706718266_Mobile_Landing_Banner.jpg",
+      "proname": "",
+      "des": "NEW users get Cashback of max. Rs. 200 on ONLY one transaction of min. Rs 499 and ALL users get up to 8X Rewards on ANY no. of transactions of ANY value using “Pay with Rewards” payment option @ Netmeds.com, & applying coupon code. Offer from 1st – 29th February 2024 *T&C"
+    }
+  ],
+  "Address": [
+    {
+      "id": 1,
+      "pincode": "413101",
+      "state": "Maharashtra",
+      "city": "Akluj",
+      "fname": "Manish",
+      "lname": "Jathar",
+      "addre": "Mg Road",
+      "lmark": "Near Government Hospital",
+      "pnum": "+91- 1234567890"
+    }
+  ]
+}

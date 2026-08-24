@@ -1,0 +1,202 @@
+<p-toast></p-toast>
+<div class="sub">
+    <div class="sub-st">
+        <p>
+            YOUR SAVING WITH NETMEDS SUBSCRIPTION
+        </p>
+        <div class="icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-cart-fill"
+                viewBox="0 0 16 16">
+                <path
+                    d="M0 1.5A.5.5 0 0 1 .5 1H2a.5.5 0 0 1 .485.379L2.89 3H14.5a.5.5 0 0 1 .491.592l-1.5 8A.5.5 0 0 1 13 12H4a.5.5 0 0 1-.491-.408L2.01 3.607 1.61 2H.5a.5.5 0 0 1-.5-.5M5 12a2 2 0 1 0 0 4 2 2 0 0 0 0-4m7 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4m-7 1a1 1 0 1 1 0 2 1 1 0 0 1 0-2m7 0a1 1 0 1 1 0 2 1 1 0 0 1 0-2" />
+            </svg>
+        </div>
+        <button (click)="Showdt()" appCust  data-bs-toggle="modal"  data-bs-target="#madaltwotime">
+            Creat subscription
+        </button>
+    </div>
+</div>
+<div class="card">
+    <div class="card-body">
+        <div style="text-align: center;" class="sei-1">
+            <div>
+                <h5>You save upto</h5>
+            </div>
+            <div>
+                <h3>{{price | custom2 }}</h3>
+            </div>
+            <div>
+                <h6>if number of subscribed deliveries are</h6>
+            </div>
+        </div>
+        <div class="sec-2">
+
+
+            <div class="card flex justify-content-center sec-2-rad">
+                <div class="rad-1" >
+                    <p-slider [(ngModel)]="value" (click)="selvalue(value)"  [disabled]="dis" class="w-full" ></p-slider>
+                   
+                </div>
+            </div>
+            <div class="sec-2-bars">
+                <div class="bars-1"  (click)="get0()">
+                    <span class="give-click"></span>
+                    <div class="dot"></div>
+                    <h4>3</h4>
+                    <p>deliveries</p>
+                </div>
+                <div class="bars-1" (click)="get50()">
+                    <span class="give-click"></span>
+                    <div class="dot"></div>
+                    <h4>6</h4>
+                    <p>deliveries</p>
+                </div>
+                <div class="bars-1" (click)="get100()">
+                    <span class="give-click"></span>
+                    <div class="dot"></div>
+                    <h4>12</h4>
+                    <p>deliveries</p>
+                </div>
+            </div>
+
+        </div>
+        <div class="sec-3">
+            <div class="sub-p">
+                <p>NETMEDS SUBSCRIPTION BENEFITS</p>
+            </div>
+            <ul class="pointer-st">
+                <li class="pointer-1st">
+                    <div class="pointer-1st-img">
+                        <img  src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624543475_save_more.png"
+                            alt="">
+                    </div>
+                    <div class="card-del">
+                        <h4>Flat 18% off on every delivery</h4>
+                        <p>Guaranteed savings on every subscription order</p>
+                    </div>
+                </li>
+                <li class="pointer-1st">
+                    <div class="pointer-1st-img">
+                        <img  src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624544051_free_delivery.png"
+                            alt="">
+                    </div>
+                    <div class="card-del">
+                        <h4>FREE delivery on all orders</h4>
+                        <p>Zero shipping charges for all your subscription orders</p>
+                    </div>
+                </li>
+                <li class="pointer-1st">
+                    <div class="pointer-1st-img">
+                        <img  src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1625145272_1625040758_safe.png"
+                            alt="">
+                    </div>
+                    <div class="card-del">
+                        <h4>Auto-delivery of your medicines</h4>
+                        <p>We will be at your doorstep with your order on your preferred date and time</p>
+                    </div>
+                </li>
+                <li class="pointer-1st">
+                    <div class="pointer-1st-img">
+                        <img  src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1625145669_1625040855_composition.png"
+                            alt="">
+                    </div>
+                    <div class="card-del">
+                        <h4>Cancel, skip or reschedule anytime</h4>
+                        <p>You have full control over your Netmeds subscription, no questions asked!</p>
+                    </div>
+                </li>
+            </ul>
+            <div class="sub-button">
+                <button class="btn" data-bs-toggle="modal" data-bs-target="#exampleModal"><svg xmlns="http://www.w3.org/2000/svg"
+                        viewBox="0 0 512 512"><!--!Font Awesome Free 6.5.1 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2024 Fonticons, Inc.-->
+                        <path fill="#ffffff"
+                            d="M156.6 384.9L125.7 354c-8.5-8.5-11.5-20.8-7.7-32.2c3-8.9 7-20.5 11.8-33.8L24 288c-8.6 0-16.6-4.6-20.9-12.1s-4.2-16.7 .2-24.1l52.5-88.5c13-21.9 36.5-35.3 61.9-35.3l82.3 0c2.4-4 4.8-7.7 7.2-11.3C289.1-4.1 411.1-8.1 483.9 5.3c11.6 2.1 20.6 11.2 22.8 22.8c13.4 72.9 9.3 194.8-111.4 276.7c-3.5 2.4-7.3 4.8-11.3 7.2v82.3c0 25.4-13.4 49-35.3 61.9l-88.5 52.5c-7.4 4.4-16.6 4.5-24.1 .2s-12.1-12.2-12.1-20.9V380.8c-14.1 4.9-26.4 8.9-35.7 11.9c-11.2 3.6-23.4 .5-31.8-7.8zM384 168a40 40 0 1 0 0-80 40 40 0 1 0 0 80z" />
+                    </svg> How it works</button>
+            </div>
+
+           
+
+        </div>
+    </div>
+</div>
+
+
+
+
+<div class="modal fade" id="exampleModal" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div>
+                <ngb-carousel>
+                    <ng-template ngbSlide>
+                        <div class="picsum-img-wrapper">
+                            <img style="height: 300px;" src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624594392_start_building_your_cart.png" alt="Random first slide" />
+                        </div>
+                        <div style="position: relative !important; color: black !important; left: 0% !important;" class="carousel-caption">
+                            <h3>Start building your cart</h3>
+                            <p>Create a new refill by adding products to your cart</p>
+                        </div>
+                    </ng-template>
+                    <ng-template ngbSlide>
+                        <div class="picsum-img-wrapper">
+                            <img style="height: 300px;" src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624594451_tell_us_your_preferences.png" alt="Random second slide" />
+                        </div>
+                        <div class="carousel-caption" style="position: relative !important; color: black !important; left: 0% !important;">
+                            <h3>Create a new refill by adding products to your cart</h3>
+                            <p>Choose your total number of deliveries and the preferred interval for each delivery</p>
+                        </div>
+                    </ng-template>
+                    <ng-template ngbSlide>
+                        <div class="picsum-img-wrapper">
+                            <img style="height: 300px;" src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624594509_add_your_address.png" alt="Random third slide" />
+                        </div>
+                        <div class="carousel-caption" style="position: relative !important; color: black !important; left: 0% !important;">
+                            <h3>Add your address</h3>
+                            <p>Add your address</p>
+                        </div>
+                    </ng-template>
+                    <ng-template ngbSlide>
+                        <div class="picsum-img-wrapper">
+                            <img style="height: 300px;" src="https://www.netmeds.com/images/cms/aw_rbslider/slides/1624594614_place_your_order.png" alt="Random fourth slide" />
+                        </div>
+                        <div class="carousel-caption" style="position: relative !important; color: black !important; left: 0% !important;">
+                            <h3>Place your order</h3>
+                            <p>Pay online or choose to pay cash on delivery </p>
+                        </div>
+                    </ng-template>
+                </ngb-carousel>
+                <div class="btn-last">
+                 <button class="last-btn btn">Create New SUBSCRIPTION</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div> 
+
+
+<div class="modal fade" id="madaltwotime" tabindex="-1" aria-labelledby="madaltwotimeLabel" aria-hidden="true">
+    <div class="modal-dialog">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Add offer with address</h3>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div>
+                <div class="card-body">
+                    <div class="modal-new"> 
+                        <p>Your address Names is :   {{fildata | async }}</p> 
+                        
+                    </div>
+                </div>
+                <div class="btn-last">
+                 <button class="last-btn btn">SUBSCRIPTION with {{price | custom2}} </button>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+

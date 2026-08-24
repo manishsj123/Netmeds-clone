@@ -1,0 +1,64 @@
+.momandbaby{
+    background-color: #f3f3f3;
+    height: 480vh;
+}
+
+.item{
+    box-sizing: border-box!important;
+    clear: both;
+    font-family: Lato!important;
+    margin: 0 auto!important;
+    min-width: 1030px;
+    max-width: 1680px;
+    padding: 12px 16px!important;
+    width: 100%;
+    font-size: 12px;
+   
+}
+
+.item a{
+    text-decoration: none;
+    color: #24aeb1;
+}
+
+.selet-item{
+    font-weight: 800;
+}
+
+.main-contanat{
+    width: 100%;
+}
+
+.leftbar{
+    width: 18.5%;
+    float: left;
+    min-height: 1px;
+    position: relative;
+    margin-right: 18px;
+}
+
+.white-bg{
+    background: #fff;
+    padding: 16px;
+    margin-bottom: 36px;
+    border-radius: 8px;
+}
+
+.cate_title{
+    font-size: 20px;
+    font-weight: 400;
+    font-style: normal;
+    font-stretch: normal;
+    line-height: .8;
+    letter-spacing: .01px;
+    text-align: left;
+    color: #151b39;
+    border-bottom: 1px solid rgba(21,27,57,.04);
+    padding-bottom: 16px;
+    margin-bottom: 16px;
+    display: block;
+}
+
+.rightbar{
+    
+}

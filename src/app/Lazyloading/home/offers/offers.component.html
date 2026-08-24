@@ -1,0 +1,54 @@
+<p-toast></p-toast>
+<p-confirmDialog [style]="{width: '30vw'}"></p-confirmDialog>
+<div class="box">
+    <div class="main-offer container">
+        <div class="item">
+            <a href="">Home</a> >
+            <a href="" class="selet-item">Offers</a>
+        </div>
+        <div class="offer-title">
+            <h1> Netmeds Coupons and Offers </h1>
+        </div>
+
+        <div class="offer-list d-flex">
+            <div class="left-offerblock">
+                <h2>Category</h2>
+                <div class="clearfiex">
+                    <ul>
+                        <li>
+                            <label for="">
+                                <input type="checkbox" name="" id="">
+                                Medicine
+                            </label>
+
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="root-card">
+                <div class="roool-block col-8" *ngFor="let dt of data1">
+                    <div class="card offer-page" style="width: 18rem;">
+                        <img style="cursor: pointer;" class="card-img-top" [src]="dt.imgppath" alt="Card image cap">
+                        <div class="card-body">
+                            <h5 class="card-title">{{dt.proname}}</h5>
+                            <small class="span-code">{{dt.cuppon}}</small>
+                            <div class="copy-code">
+                                <button (click)="Copydt(dt.proname)" pInputText pTooltip="Coupon Code Copid"
+                                    tooltipEvent="focus">Copy Code</button>
+                            </div>
+                            <p class="card-text"> {{dt.des}} </p>
+                            <div class="flot-down">
+                                <hr>
+                                <span class="offer-valid">VALID TILL 29 Feb 2024</span>
+                                <span class="view-offer"><a href="">View Details</a></span>
+                                <div class="offer-button">
+                                    <button class="btn " appCust (click)="addwish(dt)" [class.clsname]="sample===dt"></button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
